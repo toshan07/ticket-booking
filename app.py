@@ -10,11 +10,7 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
 
-TARGET_URL = (
-    "https://www.district.in/sgw/events/buy-page/"
-    "muthoot-fincorp-series-2nd-odi--india-vs-sri-lanka--bengaluru/"
-    "shows/6b12e1c2c9fadb98eb53a606?open_queue=true"
-)
+TARGET_URL = "https://www.district.in/sgw/events/buy-page/muthoot-fincorp-series-2nd-odi--india-vs-sri-lanka--bengaluru/shows/6b12e1c2c9fadb98eb53a606"
 # TARGET_URL ="https://www.district.in/sgw/events/buy-page/isl-2026-27--kerala-blasters-fc-vs-punjab-fc/shows/6b0d03494ce1fd3a8be6b85c/"
 
 INTERVAL_SECONDS = 0.1
